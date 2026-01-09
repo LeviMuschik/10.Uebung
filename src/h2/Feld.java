@@ -1,7 +1,7 @@
 package h2;
 
 public class Feld {
-	private boolean boese;
+	private boolean boese = false;
 	private char direction;
 	public boolean isBoese() {
 		return boese;
